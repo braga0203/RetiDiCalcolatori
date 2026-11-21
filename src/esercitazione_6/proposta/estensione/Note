@@ -1,0 +1,64 @@
+Interfacce
+	FrontEnd_Client	extends RegistryRemotoTag_Client 
+		cercaFe		
+		+	..
+		
+	Un client deve poter agire come prima se non c'è fornt end oppure chieder al frontend
+	
+	 
+	FrontEnd_Server extends RegistryRemotoTag_Server
+		registra
+		
+	Un server deve poter agire come prima se non c'è fornt end oppure chieder al frontend
+		
+	FrontEnd_RegistryRemoto
+		registraFE
+		
+{
+	RegistryRemoto_Client extends Remote
+		cerca
+		cercaTutti
+	
+	RegistryRemoto_Server extends RegistryRemoto_Client
+		aggiungi
+		restituisciTutti
+		eliminaPrimo
+		eliminaTutti 
+		+	cerca
+		+ 	cercaTutti
+	
+	Un server deve poter svolgere tutti i metodi di un client ovvero cercare i servizi registrati
+	
+	
+	RegistryRemotoTag_Client extends RegistryRemoto_Client
+		cerca(tag) 
+		+	cerca
+		
+	RegistryRemotoTag_Server extends RegistryRemoto_Server, RegistryRemotoTag_Client
+		associaTag
+		+	cerca(tag) 
+		+	cerca
+		+	aggiungi
+		+	restituisciTutti
+		+	eliminaPrimo
+		+	eliminaTutti 
+		+	cerca
+		+ 	cercaTutti
+	ServerCongresso
+
+	Classi
+	Client_Congresso
+	Server_Congresso
+	
+	FrontEnd
+	
+	
+	RegistryRemoto
+	RegistryRemotoTag
+	
+	Classi Ausiliarie
+	Programma
+	Tag
+	RMIRegistry
+	
+}
