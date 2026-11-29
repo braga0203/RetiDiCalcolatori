@@ -1,0 +1,137 @@
+[2026-11-29 01:17:20] Nome directory ricevuto: ./Direttorio_Server
+[2026-11-29 01:17:20] Directory si apre: ./Direttorio_Server
+[2026-11-29 01:17:20] Inserisco lista file: prova_server.txt lung 19
+[2026-11-29 01:17:20] Directory scan completato: 1 file
+[2026-11-29 01:17:20] File 0: prova_server.txt
+[2026-11-29 09:25:21] Nome directory ricevuto: ./Direttorio_Server
+[2026-11-29 09:25:21] Directory si apre: ./Direttorio_Server
+[2026-11-29 09:25:21] Inserisco lista file: prova_server.txt lung 19
+[2026-11-29 09:25:21] Directory scan completato: 1 file
+[2026-11-29 09:25:21] File 0: prova_server.txt
+[2026-11-29 09:27:54] Nome directory ricevuto: ./Direttorio_Server
+[2026-11-29 09:27:54] Directory si apre: ./Direttorio_Server
+[2026-11-29 09:27:54] Inserisco lista file: prova_server.txt lung 19
+[2026-11-29 09:27:54] Directory scan completato: 1 file
+[2026-11-29 09:27:54] File 0: prova_server.txt
+[2026-11-29 09:32:06] Nome directory ricevuto: ./Direttorio_Server
+[2026-11-29 09:32:06] Directory si apre: ./Direttorio_Server
+[2026-11-29 09:32:06] Inserisco lista file: prova_server.txt lung 19
+[2026-11-29 09:32:06] Directory scan completato: 1 file
+[2026-11-29 09:32:06] File 0: prova_server.txt
+[2026-11-29 09:33:56] Nome directory ricevuto: ./Direttorio_Server
+[2026-11-29 09:33:56] Directory si apre: ./Direttorio_Server
+[2026-11-29 09:33:56] Inserisco lista file: prova_server.txt lung 19
+[2026-11-29 09:33:56] Directory scan completato: 1 file
+[2026-11-29 09:33:56] File 0: prova_server.txt
+[2026-11-29 09:37:11] Nome directory ricevuto: ./Direttorio_Server
+[2026-11-29 09:37:11] Directory si apre: ./Direttorio_Server
+[2026-11-29 09:37:11] Inserisco lista file: prova_server.txt lung 19
+[2026-11-29 09:37:11] Directory scan completato: 1 file
+[2026-11-29 09:37:11] File 0: prova_server.txt
+[2026-11-29 09:49:18] Nome directory ricevuto: ./Direttorio_Server
+[2026-11-29 09:49:18] Directory si apre: ./Direttorio_Server
+[2026-11-29 09:49:18] Inserisco lista file: prova_server.txt lung 19
+[2026-11-29 09:49:18] Directory scan completato: 1 file
+[2026-11-29 09:49:18] File 0: prova_server.txt
+[2026-11-29 09:52:26] Nome directory ricevuto: ./Direttorio_Server
+[2026-11-29 09:52:26] Directory si apre: ./Direttorio_Server
+[2026-11-29 09:52:26] Inserisco lista file: prova_server.txt lung 19
+[2026-11-29 09:52:26] Directory scan completato: 1 file
+[2026-11-29 09:52:26] File 0: prova_server.txt
+[2026-11-29 09:55:07] Nome directory ricevuto: ./Direttorio_Server
+[2026-11-29 09:55:07] Directory si apre: ./Direttorio_Server
+[2026-11-29 09:55:07] Inserisco lista file: prova_server.txt lung 19
+[2026-11-29 09:55:07] Directory scan completato: 1 file
+[2026-11-29 09:55:07] File 0: prova_server.txt
+[2026-11-29 09:58:11] Nome directory ricevuto: ./Direttorio_Server
+[2026-11-29 09:58:11] Directory si apre: ./Direttorio_Server
+[2026-11-29 09:58:11] Inserisco lista file: prova_server.txt lung 19
+[2026-11-29 09:58:11] Directory scan completato: 1 file
+[2026-11-29 09:58:11] File 0: prova_server.txt
+[2026-11-29 09:58:30] Nome directory ricevuto: ./Direttorio_Server
+[2026-11-29 09:58:30] Directory si apre: ./Direttorio_Server
+[2026-11-29 09:58:30] Inserisco lista file: prova_server.txt lung 19
+[2026-11-29 09:58:30] Directory scan completato: 1 file
+[2026-11-29 09:58:30] File 0: prova_server.txt
+[2026-11-29 09:58:49] Nome directory ricevuto: ./Direttorio_Server
+[2026-11-29 09:58:49] Directory si apre: ./Direttorio_Server
+[2026-11-29 09:58:49] Inserisco lista file: prova_server.txt lung 19
+[2026-11-29 09:58:49] Directory scan completato: 1 file
+[2026-11-29 09:58:49] File 0: prova_server.txt
+[2026-11-29 09:58:49] Avvio server passivo: 305915
+[2026-11-29 09:58:49] Server 305915: creata la socket sd=6
+[2026-11-29 09:58:49] Server 305915: connect ok
+[2026-11-29 09:58:49] Server 305915: Nome direttorio: ./Direttorio_Server
+[2026-11-29 09:58:49] Server 305915: Aperto direttorio ./Direttorio_Server
+[2026-11-29 09:58:49] Server 305915: Numero file: 1 
+[2026-11-29 09:58:49] Server 305915: Nome file: prova_server.txt
+[2026-11-29 09:58:49] Server 305915: Dimensione file: 23
+[2026-11-29 09:58:49] Server 305915: Inizio trasferimento file 0:prova_server.txt
+[2026-11-29 09:58:49] Server 305915: Fine trasferimento file
+[2026-11-29 09:58:49] Server 305915: Terminato
+[2026-11-29 09:58:49] Server passivo terminato: 305915
+[2026-11-29 10:01:08] Nome directory ricevuto: ./Direttorio_Server
+[2026-11-29 10:01:08] Directory si apre: ./Direttorio_Server
+[2026-11-29 10:01:08] Inserisco lista file: prova_server.txt lung 19
+[2026-11-29 10:01:08] Directory scan completato: 1 file
+[2026-11-29 10:01:08] File 0: prova_server.txt
+[2026-11-29 10:01:08] Avvio server passivo: 306478
+[2026-11-29 10:01:08] Server 306478: creata la socket sd=6
+[2026-11-29 10:01:08] Server 306478: connect ok
+[2026-11-29 10:01:08] Server 306478: Nome direttorio: ./Direttorio_Server
+[2026-11-29 10:01:08] Server 306478: Aperto direttorio ./Direttorio_Server
+[2026-11-29 10:01:08] Server 306478: Numero file: 1 
+[2026-11-29 10:01:08] Server 306478: Nome file: prova_server.txt
+[2026-11-29 10:01:08] Server 306478: Dimensione file: 23
+[2026-11-29 10:01:08] Server 306478: Inizio trasferimento file 0:prova_server.txt
+[2026-11-29 10:01:08] Server 306478: Fine trasferimento file
+[2026-11-29 10:01:08] Server 306478: Terminato
+[2026-11-29 10:01:08] Server passivo terminato: 306478
+[2026-11-29 10:13:40] Nome directory ricevuto: ./Direttorio_Cliente
+[2026-11-29 10:13:40] Directory si apre: ./Direttorio_Cliente
+[2026-11-29 10:13:40] Inserisco lista file: prova_client.txt lung 19
+[2026-11-29 10:13:40] Inserisco lista file: ÿÿÿÿ lung 0
+[2026-11-29 10:13:40] Inserisco lista file: ¡^ lung 0
+[2026-11-29 10:13:40] Inserisco lista file: rettorio_Server lung 0
+[2026-11-29 10:13:40] Directory scan completato: 4 file
+[2026-11-29 10:13:40] File 0: prova_client.txt
+[2026-11-29 10:13:40] File 1: ÿÿÿÿ
+[2026-11-29 10:13:40] File 2: ¡^
+[2026-11-29 10:13:40] File 3: rettorio_Server
+[2026-11-29 10:13:40] Avvio server passivo: 309122
+[2026-11-29 10:13:40] Server 309122: creata la socket sd=6
+[2026-11-29 10:13:40] Server 309122: connect ok
+[2026-11-29 10:13:40] Server passivo terminato: 309122
+[2026-11-29 10:17:53] Nome directory ricevuto: ./Direttorio_Server
+[2026-11-29 10:17:53] Directory si apre: ./Direttorio_Server
+[2026-11-29 10:17:53] Inserisco lista file: prova_server.txt lung 19
+[2026-11-29 10:17:53] Directory scan completato: 1 file
+[2026-11-29 10:17:53] File 0: prova_server.txt
+[2026-11-29 10:17:53] Avvio server passivo: 310267
+[2026-11-29 10:17:53] Server 310267: creata la socket sd=6
+[2026-11-29 10:17:53] Server 310267: connect ok
+[2026-11-29 10:19:38] Nome directory ricevuto: ./Direttorio_Server
+[2026-11-29 10:19:38] Directory si apre: ./Direttorio_Server
+[2026-11-29 10:19:38] Inserisco lista file: prova_server.txt lung 19
+[2026-11-29 10:19:38] Directory scan completato: 1 file
+[2026-11-29 10:19:38] File 0: prova_server.txt
+[2026-11-29 10:19:38] Avvio server passivo: 310677
+[2026-11-29 10:19:38] Server 310677: creata la socket sd=6
+[2026-11-29 10:19:38] Server 310677: connect ok
+[2026-11-29 10:19:38] Server passivo terminato: 310677
+[2026-11-29 10:26:34] Nome directory ricevuto: ./Direttorio_Server
+[2026-11-29 10:26:34] Directory si apre: ./Direttorio_Server
+[2026-11-29 10:26:34] Inserisco lista file: prova_server.txt lung 19
+[2026-11-29 10:26:34] Directory scan completato: 1 file
+[2026-11-29 10:26:34] File 0: prova_server.txt
+[2026-11-29 10:26:34] Avvio server passivo: 0
+[2026-11-29 10:26:34] Server 0: creata la socket sd=6
+[2026-11-29 10:26:34] Server 0: connect ok
+[2026-11-29 10:26:34] Server passivo terminato: 0
+[2026-11-29 10:27:02] Nome directory ricevuto: ./Direttorio_Server
+[2026-11-29 10:27:02] Directory si apre: ./Direttorio_Server
+[2026-11-29 10:27:02] Inserisco lista file: prova_server.txt lung 19
+[2026-11-29 10:27:02] Directory scan completato: 1 file
+[2026-11-29 10:27:02] File 0: prova_server.txt
+[2026-11-29 10:28:04] Nome directory ricevuto: ./Dir
+[2026-11-29 10:28:04] Directory si apre: ./Dir

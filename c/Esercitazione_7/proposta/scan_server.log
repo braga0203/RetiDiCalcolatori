@@ -1,0 +1,24 @@
+[2026-11-28 11:32:49] Directory richiesta: .
+[2026-11-28 11:32:49] Directory si apre: .
+[2026-11-28 11:32:49] Cerco nel direttorio file piu lunghi di 1
+[2026-11-28 11:32:49] Inserisco lista file: scan_proc.c lung 6359
+[2026-11-28 11:32:49] Inserisco lista file: scan_client.c lung 4182
+[2026-11-28 11:32:49] Inserisco lista file: scan.h lung 2777
+[2026-11-28 11:32:49] Inserisco lista file: scan_server lung 43248
+[2026-11-28 11:32:49] Inserisco lista file: scan_xdr.c lung 2210
+[2026-11-28 11:32:49] Inserisco lista file: scan_clnt.c lung 969
+[2026-11-28 11:32:49] Inserisco lista file: scan_svc.c lung 2380
+[2026-11-28 11:32:49] Inserisco lista file: scan.x lung 1190
+[2026-11-28 11:32:49] Directory scan completato: 8 file
+[2026-11-28 11:35:43] Directory richiesta: .
+[2026-11-28 11:35:43] Directory si apre: .
+[2026-11-28 11:35:43] Cerco nel direttorio file piu lunghi di 1
+[2026-11-28 11:35:43] Inserisco lista file: scan_proc.c lung 6362
+[2026-11-28 11:35:43] Inserisco lista file: scan_client.c lung 4182
+[2026-11-28 11:35:43] Inserisco lista file: scan.h lung 2777
+[2026-11-28 11:35:43] Inserisco lista file: scan_server lung 47400
+[2026-11-28 11:35:43] Inserisco lista file: scan_xdr.c lung 2210
+[2026-11-28 11:35:43] Inserisco lista file: scan_clnt.c lung 969
+[2026-11-28 11:35:43] Inserisco lista file: scan_svc.c lung 2380
+[2026-11-28 11:35:43] Inserisco lista file: scan.x lung 1190
+[2026-11-28 11:35:43] Directory scan completato: 8 file
